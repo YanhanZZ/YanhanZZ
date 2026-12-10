@@ -4,9 +4,6 @@
 
 # 👩‍💻ABOUT ME
 
-- 🔭 I’m a student and the git is for my course projects and programs which I am interested in.
-- 🌱 I’m currently learning Machine Learning and Optimization Method.
-- 💻 I use daily .py, .sql, .r...
-
-# 💼Recent Activity
-Loading...
+- 🔭 The git is for my course projects and programs which I am interested in.
+- 🌱 Machine Learning, Agents RL, Optimization Method
+- 💻 Python, PyTorch, SQL, R
