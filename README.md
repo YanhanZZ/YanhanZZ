@@ -5,5 +5,5 @@
 # 👩‍💻ABOUT ME
 
 - 🔭 The git is for my course projects and programs which I am interested in.
-- 🌱 Machine Learning, Agents RL, Optimization Method
+- 🌱 Machine Learning, Agentic RL, Optimization Method
 - 💻 Python, PyTorch, SQL, R
